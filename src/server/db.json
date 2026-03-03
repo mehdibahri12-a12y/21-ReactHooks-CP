@@ -1,0 +1,42 @@
+{
+  "movies": [
+    {
+      "id": "ce5f",
+      "title": "Hoppers",
+      "imgUrl": "https://imgs.search.brave.com/rPQq7fXOg-kTqpHaVcDUMB97_BvM8zCvEdQ4J7P-kSo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sdW1p/ZXJlLWEuYWthbWFp/aGQubmV0L3YxL2lt/YWdlcy9wX2Rpc25l/eW1vdmllc19ob3Bw/ZXJzX3Bvc3Rlcl9v/ZmZpY2lhbHBvc3Rl/cl81NDlmM2UxNC5q/cGVn",
+      "rating": 7,
+      "description": "big bear, small happy Castor"
+    },
+    {
+      "title": "Lilo and Stitch",
+      "imgUrl": "https://imgs.search.brave.com/11pv0gb9KomtXnuCLo7rzKKCscP8vSiShxT4tzjlH6E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sdW1p/ZXJlLWEuYWthbWFp/aGQubmV0L3YxL2lt/YWdlcy9wX2Rpc25l/eW1vdmllc19saWxv/YW5kc3RpdGNoX25v/d3N0cmVhbWluZ19w/b3N0ZXJfNmZlOWIx/N2EuanBlZw",
+      "rating": 9,
+      "description": "classic OG\n",
+      "id": "e885"
+    },
+    {
+      "title": "Elio",
+      "imgUrl": "https://imgs.search.brave.com/xDnezEcrj3onb4641am8uogyhR2pkj9sgEFq3Ie_Sz8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sdW1p/ZXJlLWEuYWthbWFp/aGQubmV0L3YxL2lt/YWdlcy9wX2VsaW9f/ZGlzbmV5cGx1c19u/b3dhdmFpbGFibGVf/cG9zdGVyX3YxX2Qy/OTA5ZDI0LmpwZWc",
+      "rating": 9.5,
+      "description": "Dreamy",
+      "id": "7f8f"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123"
+    },
+    {
+      "id": "5a20",
+      "username": "mehdi",
+      "password": "mehdi123"
+    },
+    {
+      "id": "aa63",
+      "username": "mehdi@gmail.com",
+      "password": "12345"
+    }
+  ]
+}
